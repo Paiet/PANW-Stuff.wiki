@@ -1,3 +1,11 @@
+
+### Site-to-site IPsec VPN: network to network
+- A site-to-site IPsec VPN lets businesses extend their network resources to branch offices, home offices, and business partner sites. Organizations use site-to-site VPNs when distance makes it impractical to have direct network connections between these sites. Establishing and maintaining site-to-site VPN connections requires dedicated equipment
+
+### In a paragraph, identify and explain an issue that might arise with private addressing, NAT, and site-to-site VPNs
+- I have a No-NAT rule on my GolbaProtect gateway due to the fact that all traffic from the inside zone to the outside zone uses source nat, so I needed a nat policy rule so that internal requests for the GP portal wouldn't get their address translated by the egress rule. I also had to move rules around to fix the order of which the fw would process rules.
+
+
 GlobalProtect Agent
 -------------------
 The GlobalProtect agent is a small piece of software that resides on the end user's PC (Mac too). This Agent can be delivered to the user automatically via Active Directory, SMS, or Microsoft System Configuration Manager or downloaded directly from the GlobalProtect Portal. The Agent does three key things: It communicates to the GlobalProtect Portal to obtain the appropriate policy for the user. It establishes and maintains a secured connection to the nearest (fastest) Palo Alto Networks GlobalProtect Gateway. And lastly -- if you have a GlobalProtect license, it compiles a Host Information Profile (HIP) of the client device, including patch level, disk encryption, antivirus version, and a whole lot more!
